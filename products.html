@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=============== FAVICON ===============-->
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+
+    <!--=============== FONTAWESOME ===============-->
+    <script src="https://kit.fontawesome.com/b1409704b8.js" crossorigin="anonymous"></script>
+
+    <!--=============== REMIX ICONS ===============-->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="plantarium.css">
+    <link rel="stylesheet" href="product.css"
+
+    <title>Bloomify</title>
+</head>
+
+<body>
+    <!--==================== HEADER ====================-->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <i class="fas fa-spa nav__logo-icon"></i></i> Bloomify
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="plantarium.html" class="nav__link active-link">Home</a>
+                    </li>
+                    <li>
+                        <a href="#" class="nav__link active-link">Categories <i class="fas fa-caret-down"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="medicinalplants.html">Medicinal Plant</a></li>
+                            <li><a href="floweringplants.html">Flowering Plant</a></li>
+                            <li><a href="indoorplants.html">Indoor Plant</a></li>
+                            <li><a href="outdoorplants.html">Outdoor Plant</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav__item">
+                        <a href="products.html" class="nav__link">Products</a>
+                    </li>
+                    
+                    <li class="nav__item">
+                        <a href="contactus.html" class="nav__link">Contact Us</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="login.html" class="nav__link">Login</a>
+                    </li>
+                </ul>
+
+                <div class="nav__close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+
+            <div class="nav__btns">
+                <!-- Theme change button -->
+                <i class="far fa-moon change-theme" id="theme-button"></i>
+
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+
+    <section class="product section container" id="products">
+        <h2 class="section__title-center">
+            Choose Your Desired From Our Collection
+        </h2>
+
+        <p class="product__description">
+            Here are some selected plants from our showroom, all are in excellent
+            shape and has a long life span. Buy and enjoy best quality.
+        </p>
+
+        <div class="product__container grid">
+            <article class="product__card">
+                <div class="product__circle" ></div>
+
+                <img src="img/products/product1.png" alt="" class="product__img">
+
+                <h3 class="product__title">Bagonia Plant</h3>
+                <span class="product__price">200 &#8377</span>
+                
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully.  Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+        
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+
+                <img src="img/products/product2.png" alt="" class="product__img">
+
+                <h3 class="product__title">Reshi Mashroom Plant</h3>
+                <span class="product__price">150 &#8377</span>
+
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+
+                <img src="img/products/product3.png" alt="" class="product__img">
+
+                <h3 class="product__title">Bleeding Heart</h3>
+                <span class="product__price">150 &#8377</span>
+
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+
+                <img src="img/products/product4.png" alt="" class="product__img">
+
+                <h3 class="product__title">Lady Ferns</h3>
+                <span class="product__price">200 &#8377</span>
+
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+
+                <img src="img/products/product5.png" alt="" class="product__img">
+
+                <h3 class="product__title">Day Lily</h3>
+                <span class="product__price">250 &#8377</span>
+
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+
+                <img src="img/products/product6.png" alt="" class="product__img">
+
+                <h3 class="product__title">Chamomile</h3>
+                <span class="product__price">250 &#8377</span>
+
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/product7.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Astible Plant</h3>
+                <span class="product__price">150 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/product8.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Jiaogulan Plant</h3>
+                <span class="product__price">280 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/product9.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Dandelion</h3>
+                <span class="product__price">180 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/product10.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Ginger Plant</h3>
+                <span class="product__price">200 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/product11.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Schisandra Berries</h3>
+                <span class="product__price">250 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/product12.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Golden Root</h3>
+                <span class="product__price">150 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/product13.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Hosta Plant</h3>
+                <span class="product__price">180 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/product14.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Turtle Head Plant</h3>
+                <span class="product__price">250 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/product15.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Yellow Corydalis</h3>
+                <span class="product__price">250 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/product16.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Cardinal Flower</h3>
+                <span class="product__price">250 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro16.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Air Plant</h3>
+                <span class="product__price">250 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro15.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Watermelon peperomia</h3>
+                <span class="product__price">350 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro14.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Rubber Plant</h3>
+                <span class="product__price">200 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro13.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Fiddle Leaf Fig</h3>
+                <span class="product__price">200 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro12.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Chinese Evergreen</h3>
+                <span class="product__price">250 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro11.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Peace Lily</h3>
+                <span class="product__price">290 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro10.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Parlor Palm</h3>
+                <span class="product__price">150 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro9.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Prayer Plant</h3>
+                <span class="product__price">250 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro8.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Grenadine Alternanthera</h3>
+                <span class="product__price">180 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro7.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Ipomoea</h3>
+                <span class="product__price">220 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro6.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Lantana Dallas Red</h3>
+                <span class="product__price">250 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro5.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Song Of India</h3>
+                <span class="product__price">320 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro4.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Portulaca</h3>
+                <span class="product__price">190 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro3.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Plumbago Blue</h3>
+                <span class="product__price">250 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro2.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Schefflera Green</h3>
+                <span class="product__price">200 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+
+            <article class="product__card">
+                <div class="product__circle"></div>
+            
+                <img src="img/products/pro1.png" alt="" class="product__img">
+            
+                <h3 class="product__title">Golden Dewdrops</h3>
+                <span class="product__price">250 &#8377</span>
+            
+                <button class="button--flex product__button" onclick="openPopup()">Buy Now</button>
+                <div class="popup" id="popup">
+                    <img src="img/tick.png">
+                    <h2>Thank You</h2>
+                    <p>Your Product has been added Successfully. Thanks!</p>
+                    <button type="button" onclick="closePopup()">OK</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+
+    <footer class="footer section">
+        <div class="footer__container container grid">
+            <div class="footer__content">
+                <a href="#" class="footer__logo">
+                    <i class="fas fa-spa nav__logo-icon"></i></i> Bloomify
+                </a>
+    
+                <h3 class="footer__title">
+                    Subscribe to our BLOOMIFY<br> to stay update
+                </h3>
+    
+                <div class="footer__subscribe">
+                    <input type="email" placeholder="Enter your email" class="footer__input">
+                    <button class="button button--flex footer__button">
+                        Subscribe
+                        <i class="fas fa-arrow-right button__icon"></i>
+                    </button>
+                </div>
+            </div>
+    
+            <div class="footer__content">
+                <h3 class="footer__title">Our Address</h3>
+    
+                <ul class="footer__data">
+                    <li class="footer__information"> 1234 - Pune</li>
+                    <li class="footer__information"> Maharashtra - 43210</li>
+                    <li class="footer__information">123-456-789</li>
+                </ul>
+            </div>
+    
+            <div class="footer__content">
+                <h3 class="footer__title">Contact Us</h3>
+    
+                <ul class="footer__data">
+                    <li class="footer__information">+91 1234567890</li>
+    
+                    <div class="footer__social">
+                        <a href="https://www.facebook.com/" class="footer__social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.instagram.com/" class="footer__social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://twitter.com/" class="footer__social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.youtube.com/" class="footer__social-link">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </ul>
+            </div>
+    
+            
+        </div>
+    
+        <p class="footer__copy">&#169; Copyrights. All rigths reserved</p>
+    </footer>
+    
+    <!--=============== SCROLL UP ===============-->
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class="fas fa-arrow-up scrollup__icon"></i>
+    </a>
+    
+    <!--=============== SCROLL REVEAL ===============-->
+    <script src="scrollreveal.min.js"></script>
+    
+    <!--=============== MAIN JS ===============-->
+    <script src="plantarium.js"></script>
+    <script src="product.js"></script>
+    </body>
+    
+    </html>
